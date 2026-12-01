@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+~/.sui-memory/
+*.db
+.env
+CLAUDE.md
+HANDOVER.md
